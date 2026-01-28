@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* Custom colors */
+:root {
+    --color-golden: #D4AF37;
+    --color-golden-light: #F4D03F;
+}
+
+/* Custom utility classes */
+@layer utilities {
+    .text-golden {
+        color: var(--color-golden);
+    }
+
+    .text-golden-light {
+        color: var(--color-golden-light);
+    }
+
+    .bg-golden {
+        background-color: var(--color-golden);
+    }
+
+    .border-golden {
+        border-color: var(--color-golden);
+    }
+
+    /* Custom gradients */
+    .gradient-gold {
+        background: linear-gradient(to right, #D4AF37, #F4D03F);
+    }
+
+    .gradient-dark-br {
+        background: linear-gradient(to bottom right, #000000, #1F2937, #000000);
+    }
+
+    .gradient-transparent-br {
+        background: linear-gradient(to bottom right, #000000, transparent, #000000);
+    }
+
+    .gradient-dark-b {
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent, rgba(0, 0, 0, 0.6));
+    }
+
+    .gradient-text-white {
+        background: linear-gradient(to right, #ffffff, #F4D03F, #ffffff);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+}
+
+/* Custom animations */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slide-up {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
+}
+
+.animate-slide-up {
+    animation: slide-up 0.7s ease-out forwards;
+}
